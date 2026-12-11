@@ -2,7 +2,9 @@
 
 Velocity 代理端跨服聊天插件：统一所有子服的聊天格式（支持 MiniMessage 模板、子服显示名映射、LuckPerms 前缀）并在全服广播。
 
-推荐与配套 Fabric 子服模组 [fabric-chat-silencer](https://github.com/Cookie222333/fabric-chat-silencer) 组合使用，彻底解决 Minecraft 1.19.1+ / 26.1–26.4 签名聊天被取消踢人问题。
+推荐与配套子服静默插件组合使用（彻底解决 Minecraft 1.19.1+ / 26.1–26.4 签名聊天被取消踢人问题）：
+- **Fabric 子服**：[fabric-chat-silencer](https://github.com/Cookie222333/fabric-chat-silencer)（MC 26.1–26.4）
+- **Paper / Purpur / Folia 子服**：[PaperChatSilencer](https://github.com/Cookie222333/PaperChatSilencer)（MC 1.21.x / 26.1–26.4）
 
 ## 1. 兼容版本
 
